@@ -44,8 +44,6 @@ The app provides a seamless shopping experience with authentication, product cat
 
 ## 📱 Screenshots & Demo
 
-## 📱 Screenshots & Demo
-
 ### Onboarding
 
 <div style="display:flex; flex-wrap:wrap; gap:10px;">
