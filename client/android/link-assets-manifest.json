@@ -1,0 +1,265 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/AirbnbCereal_W_Bd.otf",
+      "sha1": "8f29435a16c1fa2fac116f9f26bbda068103ee1b"
+    },
+    {
+      "path": "assets/fonts/AirbnbCereal_W_Bk.otf",
+      "sha1": "22d5eb3bfb8578c0291c71b9b7c8d509f1dbb04a"
+    },
+    {
+      "path": "assets/fonts/AirbnbCereal_W_Blk.otf",
+      "sha1": "30cc1d592b9e34052cbc66c2b58e6bd702baac3b"
+    },
+    {
+      "path": "assets/fonts/AirbnbCereal_W_Lt.otf",
+      "sha1": "f746f590bc39817d508a839910e15d9a5f04f3c4"
+    },
+    {
+      "path": "assets/fonts/AirbnbCereal_W_Md.otf",
+      "sha1": "74bfcb77657f123d55c1a319f8f4dd354bf83da4"
+    },
+    {
+      "path": "assets/fonts/AirbnbCereal_W_XBd.otf",
+      "sha1": "8f0a449eabb15871663306d8ffccc8d795dde2ce"
+    },
+    {
+      "path": "assets/fonts/AntDesign.ttf",
+      "sha1": "4e77868439280fb434d4697c7b911271406c81f3"
+    },
+    {
+      "path": "assets/fonts/DAGGERSQUARE.otf",
+      "sha1": "e44e031413c10b81da49421f18a337e6443875bd"
+    },
+    {
+      "path": "assets/fonts/Entypo.ttf",
+      "sha1": "12b5670eb178138f77285d5f2c246d3cc5fa67d6"
+    },
+    {
+      "path": "assets/fonts/EvilIcons.ttf",
+      "sha1": "91d377ea3cf47490b256c2ed081704a7dabdae0c"
+    },
+    {
+      "path": "assets/fonts/Facon.ttf",
+      "sha1": "87f58934a1b432ac270f162f9b884e80b07ed3d4"
+    },
+    {
+      "path": "assets/fonts/Feather.ttf",
+      "sha1": "e6604258b1ced5efd51360875d782fca65381d47"
+    },
+    {
+      "path": "assets/fonts/FontAwesome.ttf",
+      "sha1": "13b1eab65a983c7a73bc7997c479d66943f7c6cb"
+    },
+    {
+      "path": "assets/fonts/FontAwesome5_Brands.ttf",
+      "sha1": "3fa2d67cef22da5c3f3eb5730c6afbd6fecf0372"
+    },
+    {
+      "path": "assets/fonts/FontAwesome5_Regular.ttf",
+      "sha1": "7d849a3981a716e2ba4a84634bc57d0b8054a6a3"
+    },
+    {
+      "path": "assets/fonts/FontAwesome5_Solid.ttf",
+      "sha1": "c1b9fae262f42868c075ac865a8ab34920e20a2c"
+    },
+    {
+      "path": "assets/fonts/FontAwesome6_Brands.ttf",
+      "sha1": "7ce89c71d5a51ac65b159c71422783dd86529c66"
+    },
+    {
+      "path": "assets/fonts/FontAwesome6_Regular.ttf",
+      "sha1": "775e2ecfc18d22b177274453d4c014ca6be63208"
+    },
+    {
+      "path": "assets/fonts/FontAwesome6_Solid.ttf",
+      "sha1": "2b8e11389d98122399667cf64941eb58497dc128"
+    },
+    {
+      "path": "assets/fonts/Fontisto.ttf",
+      "sha1": "c090a3ec96a3f1bb9b615c2f3f204ce0dcdcdbc3"
+    },
+    {
+      "path": "assets/fonts/Foundation.ttf",
+      "sha1": "4b2bce6c792493a4a5716b6fec2dbefe89492c3f"
+    },
+    {
+      "path": "assets/fonts/Higher Jump.ttf",
+      "sha1": "c47b837ca4f242e2473cd0723144c59ae15741b2"
+    },
+    {
+      "path": "assets/fonts/Ionicons.ttf",
+      "sha1": "86e07c3d974eb09099e6e5a9b3b8310303cf0feb"
+    },
+    {
+      "path": "assets/fonts/LaOriental.otf",
+      "sha1": "26ae2346f0808bc7f978bf630f0a688b61256552"
+    },
+    {
+      "path": "assets/fonts/MaterialCommunityIcons.ttf",
+      "sha1": "4c2a838b00dbb5e8bb1b368fce0de534e8eb241c"
+    },
+    {
+      "path": "assets/fonts/MaterialIcons.ttf",
+      "sha1": "7e02c3f005532ff4d24148567c84089756a7848a"
+    },
+    {
+      "path": "assets/fonts/MaverickGrotesk.otf",
+      "sha1": "c9160e57637a2a281f762e4eb320a51d5021dba6"
+    },
+    {
+      "path": "assets/fonts/Octicons.ttf",
+      "sha1": "56acefc0731f35ee23b195b1c8cb5fa94a0db97b"
+    },
+    {
+      "path": "assets/fonts/octin sports rg.otf",
+      "sha1": "7056f216b0602cfb1a82fd5fc073350c1ef571d3"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-Bold.ttf",
+      "sha1": "5ca9b1fed6fa826bcd74a90624fe0fa2d9b10db9"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-BoldItalic.ttf",
+      "sha1": "4d48baf883294e634b40fab13ae773c1a89b4ecf"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-ExtraBold.ttf",
+      "sha1": "2f37cb86645df10affdaefe32e0d367c61487d73"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-ExtraBoldItalic.ttf",
+      "sha1": "82e86c63a13c4f0158d3e7e2bedf42db1fae92dc"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-Italic.ttf",
+      "sha1": "d2366db9c0ac58643156c629409edba4097f36d7"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-Light.ttf",
+      "sha1": "36514e24ba6ec85d65770310c0c6dc345f8df204"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-LightItalic.ttf",
+      "sha1": "5bb1046e22abbbfe9b581ca6d725f11f87ab6cbf"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-Medium.ttf",
+      "sha1": "ab5f2c2782a0375d3ac7b834cf5e4bd5a34e0596"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-MediumItalic.ttf",
+      "sha1": "6aa4579a321ac50e472d365292e2c8655e060850"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-Regular.ttf",
+      "sha1": "02ff457da3d6a5cbd9b724d67ddfe04a475629e4"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-SemiBold.ttf",
+      "sha1": "4cdfa2d1c0f59e850270303fba59a2ee9c7fa9b6"
+    },
+    {
+      "path": "assets/fonts/OpenSans_Condensed-SemiBoldItalic.ttf",
+      "sha1": "17ed332f677efa739bf69db84ff5701a4670b9f1"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-Bold.ttf",
+      "sha1": "0eaebb398eb9c4b76a4a4b35e14bfce27143a343"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-BoldItalic.ttf",
+      "sha1": "5e7958bb61e18669f5b027e5a7dd241c5f7501ac"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-ExtraBold.ttf",
+      "sha1": "0cb7f90387d655115f7e616225351ca28c4281e4"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-ExtraBoldItalic.ttf",
+      "sha1": "5615756fffe5247fb28cf40f06ea6f5bce314af8"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-Italic.ttf",
+      "sha1": "f5e3e1b9b2fbe64c6da453a4d254760d9a118da7"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-Light.ttf",
+      "sha1": "b11092193079ea83836e2ec3a03e8604853281af"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-LightItalic.ttf",
+      "sha1": "99d36fab637575161c4bd49a610df1a24a43b537"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-Medium.ttf",
+      "sha1": "4cb07b1df33da931e34dd4ee8b05bad1176fe015"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-MediumItalic.ttf",
+      "sha1": "3750342910ad3d1162dd5854807e68c8984529d7"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-Regular.ttf",
+      "sha1": "c0db672a3020eac972b232c55b830a38654ba0e1"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-SemiBold.ttf",
+      "sha1": "26a2922ed8ae1463e9d3ba0db9c2ad3eac38681b"
+    },
+    {
+      "path": "assets/fonts/OpenSans_SemiCondensed-SemiBoldItalic.ttf",
+      "sha1": "44c7798ee52de7a6249a30d6675862785814298e"
+    },
+    {
+      "path": "assets/fonts/PatrickHandSC.ttf",
+      "sha1": "d1892c0b858b35942e0f354563938e7babb0edba"
+    },
+    {
+      "path": "assets/fonts/Radlush.ttf",
+      "sha1": "779e4ebed3e716d0c9ba9ff7fcd0b3ca8b4208fb"
+    },
+    {
+      "path": "assets/fonts/SimpleLineIcons.ttf",
+      "sha1": "9ffb81a5a11112e292f2cc323e98486bad597599"
+    },
+    {
+      "path": "assets/fonts/UnicaOne.ttf",
+      "sha1": "b7d90ad1591f1b4f24a13955bbf903eb8d5f9ce4"
+    },
+    {
+      "path": "assets/fonts/UTM-Dense.ttf",
+      "sha1": "f39acf443b25cffd1f153b91bb655e63564bc952"
+    },
+    {
+      "path": "assets/fonts/YanoneKaffeesatz-Bold.ttf",
+      "sha1": "dda20e0e12a234e1e810a6897730dd7fbdf45b6b"
+    },
+    {
+      "path": "assets/fonts/YanoneKaffeesatz-ExtraLight.ttf",
+      "sha1": "b2fc722c041dd54c6836674bdff040b65b958a1f"
+    },
+    {
+      "path": "assets/fonts/YanoneKaffeesatz-Light.ttf",
+      "sha1": "d22d1c06dcbf3b8adad4f64465827a255624eaa3"
+    },
+    {
+      "path": "assets/fonts/YanoneKaffeesatz-Medium.ttf",
+      "sha1": "1342eb2a8ae400a993927e4cbdfa1a5bf0d10b8a"
+    },
+    {
+      "path": "assets/fonts/YanoneKaffeesatz-Regular.ttf",
+      "sha1": "8e52d8409fb1b576362596d9df5b012b11ad145e"
+    },
+    {
+      "path": "assets/fonts/YanoneKaffeesatz-SemiBold.ttf",
+      "sha1": "efb8e3936801b1e2e12023fe44f9b9131b8388e8"
+    },
+    {
+      "path": "assets/fonts/Zocial.ttf",
+      "sha1": "6a48a962b06cc3acbdfd61df0d9a34744eea5e8d"
+    }
+  ]
+}

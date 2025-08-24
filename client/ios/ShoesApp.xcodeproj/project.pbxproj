@@ -1,0 +1,957 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E356F31AD99517003FC87E /* ShoesAppTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* ShoesAppTests.m */; };
+		0C80B921A6F3F58F76C31292 /* libPods-ShoesApp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-ShoesApp.a */; };
+		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		7699B88040F8A987B510C191 /* libPods-ShoesApp-ShoesAppTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 19F6CBCC0A4E27FBF8BF4A61 /* libPods-ShoesApp-ShoesAppTests.a */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		DD22A21A6710429D916BBE73 /* AirbnbCereal_W_Bd.otf in Resources */ = {isa = PBXBuildFile; fileRef = 4039D99AB3FA418B96722248 /* AirbnbCereal_W_Bd.otf */; };
+		B98E6C2C40F440EF95396B74 /* AirbnbCereal_W_Bk.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3DB0E256B52F44F3BD4EAFBC /* AirbnbCereal_W_Bk.otf */; };
+		FD5D5F4089D145F9A44D71C0 /* AirbnbCereal_W_Blk.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2D8F2D22CD5D46A5BA087C6A /* AirbnbCereal_W_Blk.otf */; };
+		B7C1F22C496C400B92E65DA0 /* AirbnbCereal_W_Lt.otf in Resources */ = {isa = PBXBuildFile; fileRef = 08E21A4A689D4088AFB3B31E /* AirbnbCereal_W_Lt.otf */; };
+		2A293D073E5E4654B87D4814 /* AirbnbCereal_W_Md.otf in Resources */ = {isa = PBXBuildFile; fileRef = 7D1720BDFF9E458E85E6B95A /* AirbnbCereal_W_Md.otf */; };
+		A6F7F6545EC74C00923F87CA /* AirbnbCereal_W_XBd.otf in Resources */ = {isa = PBXBuildFile; fileRef = EEF0E9579683416C8F709BDA /* AirbnbCereal_W_XBd.otf */; };
+		2C78192652984AF7BF7F63AE /* AntDesign.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2842C9CA207845E49372544A /* AntDesign.ttf */; };
+		2BEB175F2F274392874635FB /* Entypo.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 80E030BC251441D7BC72609D /* Entypo.ttf */; };
+		AE47FF6991E7434CB8D07406 /* EvilIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA6709A7F73F4B67B3D7FD4D /* EvilIcons.ttf */; };
+		4635EE109BF94C0E9205C26B /* Feather.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE6F99687AD340D6B12B7341 /* Feather.ttf */; };
+		7D438EE2EC5441929D5E45D8 /* FontAwesome.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BFD10EFA58C94C52ACC159F6 /* FontAwesome.ttf */; };
+		DF4B1BFD9F84412CAF89E977 /* FontAwesome5_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 64417F99E7E4413D9A1E979C /* FontAwesome5_Brands.ttf */; };
+		04A0BCB482C143F980E8C08E /* FontAwesome5_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9826BA58A504BA9BCB377ED /* FontAwesome5_Regular.ttf */; };
+		31341B88ECC44F56A2D6CF39 /* FontAwesome5_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BAC4235AD6A240429BDA793E /* FontAwesome5_Solid.ttf */; };
+		D8CE8F191F9D49CDA525AC55 /* FontAwesome6_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9721229A0DB44A74907DD9DD /* FontAwesome6_Brands.ttf */; };
+		1B9159A3713146448C1236C5 /* FontAwesome6_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4A400D487FDA4A3390D5A397 /* FontAwesome6_Regular.ttf */; };
+		1EAF97A2F8084864BBDEBE19 /* FontAwesome6_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 835DF3969B9D49D3B079ECF0 /* FontAwesome6_Solid.ttf */; };
+		77785D405481474B8481A97D /* Fontisto.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 796EAC14456F470C8DD1F377 /* Fontisto.ttf */; };
+		C4FB5241EB2A49F694E99011 /* Foundation.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1EA6B2A1B4264802ADCAC8D7 /* Foundation.ttf */; };
+		875975EAF43D4C8CB6E87E10 /* Ionicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D375F73C1B0F4722BC9C17FC /* Ionicons.ttf */; };
+		6DDDC99B2E8D4BF4BB0FCEC7 /* MaterialCommunityIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DAA334C9B6364157A2122988 /* MaterialCommunityIcons.ttf */; };
+		67230C17B1C74A27A55F3570 /* MaterialIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CCC3CA3BED1640A3B8F3BA39 /* MaterialIcons.ttf */; };
+		6032279F06AA4274A38230A2 /* Octicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FB482BCCA05D488E81BA7B82 /* Octicons.ttf */; };
+		6D1A0A5A4095441888DA3683 /* SimpleLineIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 23E744260DA640DA84EE45CA /* SimpleLineIcons.ttf */; };
+		1B1F4FB3FC81488DA0A05908 /* Zocial.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EFEF65699E974E0BAD2EAA9B /* Zocial.ttf */; };
+		F8332CAEFC714D00B79E92BA /* DAGGERSQUARE.otf in Resources */ = {isa = PBXBuildFile; fileRef = 9DC8A973423440C2B8193CAC /* DAGGERSQUARE.otf */; };
+		DB822A8573AD4D978E3AF135 /* LaOriental.otf in Resources */ = {isa = PBXBuildFile; fileRef = 17A0DE98849544679E9EB17A /* LaOriental.otf */; };
+		F8A25274924E4E6AB56840C9 /* octin sports rg.otf in Resources */ = {isa = PBXBuildFile; fileRef = 4E5FD12E50E44578A8C85DD9 /* octin sports rg.otf */; };
+		646BDB27092F4328ACD4832B /* Facon.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 68E5B085DE0D479C8230640D /* Facon.ttf */; };
+		E12201E3450B4CB2BB195F85 /* Higher Jump.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B7FE1B5843DF4BC39578579F /* Higher Jump.ttf */; };
+		661E3E2884664D2C8815D9A0 /* MaverickGrotesk.otf in Resources */ = {isa = PBXBuildFile; fileRef = 37764C78B5D547B5981A28CF /* MaverickGrotesk.otf */; };
+		619FEB52D84D48A9A6E53F15 /* OpenSans_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 616823A1F4E541CF8BA9FAF4 /* OpenSans_Condensed-Bold.ttf */; };
+		F377910BB5374871B2A8C465 /* OpenSans_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B292E8A3EABC43C28BD46757 /* OpenSans_Condensed-BoldItalic.ttf */; };
+		5E4D372D71CB46CFA0242BC8 /* OpenSans_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B79316C79C4346BC979D59B6 /* OpenSans_Condensed-ExtraBold.ttf */; };
+		E13B502AAABC46A0BA02BA7C /* OpenSans_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 22987FE7053843A19894DEAD /* OpenSans_Condensed-ExtraBoldItalic.ttf */; };
+		913C6EEFFE4E4F90B6E3F682 /* OpenSans_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 086A7888D7244FE9BD219909 /* OpenSans_Condensed-Italic.ttf */; };
+		F2A45EC3974E4BFD9D342839 /* OpenSans_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9AA5A2283D134B79A424C6ED /* OpenSans_Condensed-Light.ttf */; };
+		7FE10078F67344FA935C5B1C /* OpenSans_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4AD6C2F7F48843F18B333C3B /* OpenSans_Condensed-LightItalic.ttf */; };
+		043BD03BE5BE494BAA9B6E60 /* OpenSans_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A439DF6D0A840D3862C7FF4 /* OpenSans_Condensed-Medium.ttf */; };
+		2769A4825B2D422D982C65CF /* OpenSans_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CFF875B61D464FDCBB11CD52 /* OpenSans_Condensed-MediumItalic.ttf */; };
+		359B34A46AC94AA1A20CA9A7 /* OpenSans_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9AA0504EE8F74AA390754F46 /* OpenSans_Condensed-Regular.ttf */; };
+		43DA6AD5DE784EEAA9A3AE77 /* OpenSans_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 90AC151D0CED4D14BBDF40DB /* OpenSans_Condensed-SemiBold.ttf */; };
+		FD7394BA34844F24BD252F80 /* OpenSans_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 215A3E797E13449CAAE6B38D /* OpenSans_Condensed-SemiBoldItalic.ttf */; };
+		2A4CD521BBC84918A534FA97 /* OpenSans_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 424684A030004DC2A27AC656 /* OpenSans_SemiCondensed-Bold.ttf */; };
+		D99447CB823642B8BB401FDB /* OpenSans_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F5B351EBF1964023BD1F16EE /* OpenSans_SemiCondensed-BoldItalic.ttf */; };
+		309F9E5DE5E64B658A087E86 /* OpenSans_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1A121D7FDDB144E593ACB16B /* OpenSans_SemiCondensed-ExtraBold.ttf */; };
+		BCF5C4270E024294ADF023B5 /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3E253A5CF72B41AAA5ACF0E6 /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf */; };
+		888E4CBBF7E2416996BE1BBB /* OpenSans_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6C69EED5CC7841BD928027FD /* OpenSans_SemiCondensed-Italic.ttf */; };
+		534A1B064D7B4C27B5A426A8 /* OpenSans_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9373A3A3D9274C8695D4AD86 /* OpenSans_SemiCondensed-Light.ttf */; };
+		3D9A02048E6546C3B99C9994 /* OpenSans_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9F615F0C64354154BDE8921F /* OpenSans_SemiCondensed-LightItalic.ttf */; };
+		9113D4AECE33479FB940C5D7 /* OpenSans_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 120CC6B917A146259D550CA3 /* OpenSans_SemiCondensed-Medium.ttf */; };
+		4C5F10918DF842BEB91C2834 /* OpenSans_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28ED6674276E4505983DA2B9 /* OpenSans_SemiCondensed-MediumItalic.ttf */; };
+		7887D2B36C124537AFCF5791 /* OpenSans_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9CAADB26A43743158D99285E /* OpenSans_SemiCondensed-Regular.ttf */; };
+		2A74D6E8C2C648ECB7B70592 /* OpenSans_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C8F86519257C405CA257EA15 /* OpenSans_SemiCondensed-SemiBold.ttf */; };
+		0E47B9A740324564B99D9EAA /* OpenSans_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 407AC2058A874B31A9BE81B8 /* OpenSans_SemiCondensed-SemiBoldItalic.ttf */; };
+		349C0A41CB0541D6994BEEC0 /* PatrickHandSC.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 71BF43697971459B96083DFE /* PatrickHandSC.ttf */; };
+		A178064B1B8E4DE3918508D7 /* Radlush.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B3FDB0CDEE064D0692D37D67 /* Radlush.ttf */; };
+		3AB9416803E34444AAE74699 /* UnicaOne.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8872AA77C2544B88A6C60397 /* UnicaOne.ttf */; };
+		DD39DCA83D3246C0B6E9AACE /* UTM-Dense.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9B179712196E494BB70CA890 /* UTM-Dense.ttf */; };
+		A26ACC9C633F412987859ED3 /* YanoneKaffeesatz-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28F1AEE2983048779AEA7A1E /* YanoneKaffeesatz-Bold.ttf */; };
+		9378B4737BE244FC9087D0A7 /* YanoneKaffeesatz-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 45D109C9F7C44155A468B66C /* YanoneKaffeesatz-ExtraLight.ttf */; };
+		BC17AF09DB3B4E8FA4284E63 /* YanoneKaffeesatz-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 49BF7904EB1148D383C7DCA2 /* YanoneKaffeesatz-Light.ttf */; };
+		345D32CE24F34EF19406C29F /* YanoneKaffeesatz-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A3C54F8F14EF4B60BA2E4E25 /* YanoneKaffeesatz-Medium.ttf */; };
+		077FFCF749A941F9B5C09F16 /* YanoneKaffeesatz-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B7F14E4841FB46BFBA36D022 /* YanoneKaffeesatz-Regular.ttf */; };
+		923B62BA472646288C80C817 /* YanoneKaffeesatz-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C6160AE23DEC4143978535AA /* YanoneKaffeesatz-SemiBold.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00E356F41AD99517003FC87E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13B07F861A680F5B00A75B9A;
+			remoteInfo = ShoesApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E356EE1AD99517003FC87E /* ShoesAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShoesAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00E356F21AD99517003FC87E /* ShoesAppTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ShoesAppTests.m; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* ShoesApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShoesApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = ShoesApp/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = ShoesApp/AppDelegate.mm; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = ShoesApp/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ShoesApp/Info.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = ShoesApp/main.m; sourceTree = "<group>"; };
+		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = ShoesApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		19F6CBCC0A4E27FBF8BF4A61 /* libPods-ShoesApp-ShoesAppTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ShoesApp-ShoesAppTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B4392A12AC88292D35C810B /* Pods-ShoesApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ShoesApp.debug.xcconfig"; path = "Target Support Files/Pods-ShoesApp/Pods-ShoesApp.debug.xcconfig"; sourceTree = "<group>"; };
+		5709B34CF0A7D63546082F79 /* Pods-ShoesApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ShoesApp.release.xcconfig"; path = "Target Support Files/Pods-ShoesApp/Pods-ShoesApp.release.xcconfig"; sourceTree = "<group>"; };
+		5B7EB9410499542E8C5724F5 /* Pods-ShoesApp-ShoesAppTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ShoesApp-ShoesAppTests.debug.xcconfig"; path = "Target Support Files/Pods-ShoesApp-ShoesAppTests/Pods-ShoesApp-ShoesAppTests.debug.xcconfig"; sourceTree = "<group>"; };
+		5DCACB8F33CDC322A6C60F78 /* libPods-ShoesApp.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ShoesApp.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ShoesApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		89C6BE57DB24E9ADA2F236DE /* Pods-ShoesApp-ShoesAppTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ShoesApp-ShoesAppTests.release.xcconfig"; path = "Target Support Files/Pods-ShoesApp-ShoesAppTests/Pods-ShoesApp-ShoesAppTests.release.xcconfig"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		4039D99AB3FA418B96722248 /* AirbnbCereal_W_Bd.otf */ = {isa = PBXFileReference; name = "AirbnbCereal_W_Bd.otf"; path = "../assets/fonts/AirbnbCereal_W_Bd.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3DB0E256B52F44F3BD4EAFBC /* AirbnbCereal_W_Bk.otf */ = {isa = PBXFileReference; name = "AirbnbCereal_W_Bk.otf"; path = "../assets/fonts/AirbnbCereal_W_Bk.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2D8F2D22CD5D46A5BA087C6A /* AirbnbCereal_W_Blk.otf */ = {isa = PBXFileReference; name = "AirbnbCereal_W_Blk.otf"; path = "../assets/fonts/AirbnbCereal_W_Blk.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		08E21A4A689D4088AFB3B31E /* AirbnbCereal_W_Lt.otf */ = {isa = PBXFileReference; name = "AirbnbCereal_W_Lt.otf"; path = "../assets/fonts/AirbnbCereal_W_Lt.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7D1720BDFF9E458E85E6B95A /* AirbnbCereal_W_Md.otf */ = {isa = PBXFileReference; name = "AirbnbCereal_W_Md.otf"; path = "../assets/fonts/AirbnbCereal_W_Md.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EEF0E9579683416C8F709BDA /* AirbnbCereal_W_XBd.otf */ = {isa = PBXFileReference; name = "AirbnbCereal_W_XBd.otf"; path = "../assets/fonts/AirbnbCereal_W_XBd.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2842C9CA207845E49372544A /* AntDesign.ttf */ = {isa = PBXFileReference; name = "AntDesign.ttf"; path = "../assets/fonts/AntDesign.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		80E030BC251441D7BC72609D /* Entypo.ttf */ = {isa = PBXFileReference; name = "Entypo.ttf"; path = "../assets/fonts/Entypo.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FA6709A7F73F4B67B3D7FD4D /* EvilIcons.ttf */ = {isa = PBXFileReference; name = "EvilIcons.ttf"; path = "../assets/fonts/EvilIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EE6F99687AD340D6B12B7341 /* Feather.ttf */ = {isa = PBXFileReference; name = "Feather.ttf"; path = "../assets/fonts/Feather.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BFD10EFA58C94C52ACC159F6 /* FontAwesome.ttf */ = {isa = PBXFileReference; name = "FontAwesome.ttf"; path = "../assets/fonts/FontAwesome.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		64417F99E7E4413D9A1E979C /* FontAwesome5_Brands.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Brands.ttf"; path = "../assets/fonts/FontAwesome5_Brands.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C9826BA58A504BA9BCB377ED /* FontAwesome5_Regular.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Regular.ttf"; path = "../assets/fonts/FontAwesome5_Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BAC4235AD6A240429BDA793E /* FontAwesome5_Solid.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Solid.ttf"; path = "../assets/fonts/FontAwesome5_Solid.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9721229A0DB44A74907DD9DD /* FontAwesome6_Brands.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Brands.ttf"; path = "../assets/fonts/FontAwesome6_Brands.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4A400D487FDA4A3390D5A397 /* FontAwesome6_Regular.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Regular.ttf"; path = "../assets/fonts/FontAwesome6_Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		835DF3969B9D49D3B079ECF0 /* FontAwesome6_Solid.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Solid.ttf"; path = "../assets/fonts/FontAwesome6_Solid.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		796EAC14456F470C8DD1F377 /* Fontisto.ttf */ = {isa = PBXFileReference; name = "Fontisto.ttf"; path = "../assets/fonts/Fontisto.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1EA6B2A1B4264802ADCAC8D7 /* Foundation.ttf */ = {isa = PBXFileReference; name = "Foundation.ttf"; path = "../assets/fonts/Foundation.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D375F73C1B0F4722BC9C17FC /* Ionicons.ttf */ = {isa = PBXFileReference; name = "Ionicons.ttf"; path = "../assets/fonts/Ionicons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		DAA334C9B6364157A2122988 /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; name = "MaterialCommunityIcons.ttf"; path = "../assets/fonts/MaterialCommunityIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CCC3CA3BED1640A3B8F3BA39 /* MaterialIcons.ttf */ = {isa = PBXFileReference; name = "MaterialIcons.ttf"; path = "../assets/fonts/MaterialIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FB482BCCA05D488E81BA7B82 /* Octicons.ttf */ = {isa = PBXFileReference; name = "Octicons.ttf"; path = "../assets/fonts/Octicons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		23E744260DA640DA84EE45CA /* SimpleLineIcons.ttf */ = {isa = PBXFileReference; name = "SimpleLineIcons.ttf"; path = "../assets/fonts/SimpleLineIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EFEF65699E974E0BAD2EAA9B /* Zocial.ttf */ = {isa = PBXFileReference; name = "Zocial.ttf"; path = "../assets/fonts/Zocial.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9DC8A973423440C2B8193CAC /* DAGGERSQUARE.otf */ = {isa = PBXFileReference; name = "DAGGERSQUARE.otf"; path = "../assets/fonts/DAGGERSQUARE.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		17A0DE98849544679E9EB17A /* LaOriental.otf */ = {isa = PBXFileReference; name = "LaOriental.otf"; path = "../assets/fonts/LaOriental.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4E5FD12E50E44578A8C85DD9 /* octin sports rg.otf */ = {isa = PBXFileReference; name = "octin sports rg.otf"; path = "../assets/fonts/octin sports rg.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		68E5B085DE0D479C8230640D /* Facon.ttf */ = {isa = PBXFileReference; name = "Facon.ttf"; path = "../assets/fonts/Facon.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B7FE1B5843DF4BC39578579F /* Higher Jump.ttf */ = {isa = PBXFileReference; name = "Higher Jump.ttf"; path = "../assets/fonts/Higher Jump.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		37764C78B5D547B5981A28CF /* MaverickGrotesk.otf */ = {isa = PBXFileReference; name = "MaverickGrotesk.otf"; path = "../assets/fonts/MaverickGrotesk.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		616823A1F4E541CF8BA9FAF4 /* OpenSans_Condensed-Bold.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Bold.ttf"; path = "../assets/fonts/OpenSans_Condensed-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B292E8A3EABC43C28BD46757 /* OpenSans_Condensed-BoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-BoldItalic.ttf"; path = "../assets/fonts/OpenSans_Condensed-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B79316C79C4346BC979D59B6 /* OpenSans_Condensed-ExtraBold.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-ExtraBold.ttf"; path = "../assets/fonts/OpenSans_Condensed-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		22987FE7053843A19894DEAD /* OpenSans_Condensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-ExtraBoldItalic.ttf"; path = "../assets/fonts/OpenSans_Condensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		086A7888D7244FE9BD219909 /* OpenSans_Condensed-Italic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Italic.ttf"; path = "../assets/fonts/OpenSans_Condensed-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9AA5A2283D134B79A424C6ED /* OpenSans_Condensed-Light.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Light.ttf"; path = "../assets/fonts/OpenSans_Condensed-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4AD6C2F7F48843F18B333C3B /* OpenSans_Condensed-LightItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-LightItalic.ttf"; path = "../assets/fonts/OpenSans_Condensed-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7A439DF6D0A840D3862C7FF4 /* OpenSans_Condensed-Medium.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Medium.ttf"; path = "../assets/fonts/OpenSans_Condensed-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CFF875B61D464FDCBB11CD52 /* OpenSans_Condensed-MediumItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-MediumItalic.ttf"; path = "../assets/fonts/OpenSans_Condensed-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9AA0504EE8F74AA390754F46 /* OpenSans_Condensed-Regular.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-Regular.ttf"; path = "../assets/fonts/OpenSans_Condensed-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		90AC151D0CED4D14BBDF40DB /* OpenSans_Condensed-SemiBold.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-SemiBold.ttf"; path = "../assets/fonts/OpenSans_Condensed-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		215A3E797E13449CAAE6B38D /* OpenSans_Condensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_Condensed-SemiBoldItalic.ttf"; path = "../assets/fonts/OpenSans_Condensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		424684A030004DC2A27AC656 /* OpenSans_SemiCondensed-Bold.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Bold.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F5B351EBF1964023BD1F16EE /* OpenSans_SemiCondensed-BoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-BoldItalic.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1A121D7FDDB144E593ACB16B /* OpenSans_SemiCondensed-ExtraBold.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-ExtraBold.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3E253A5CF72B41AAA5ACF0E6 /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-ExtraBoldItalic.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6C69EED5CC7841BD928027FD /* OpenSans_SemiCondensed-Italic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Italic.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9373A3A3D9274C8695D4AD86 /* OpenSans_SemiCondensed-Light.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Light.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9F615F0C64354154BDE8921F /* OpenSans_SemiCondensed-LightItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-LightItalic.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		120CC6B917A146259D550CA3 /* OpenSans_SemiCondensed-Medium.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Medium.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		28ED6674276E4505983DA2B9 /* OpenSans_SemiCondensed-MediumItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-MediumItalic.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9CAADB26A43743158D99285E /* OpenSans_SemiCondensed-Regular.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-Regular.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C8F86519257C405CA257EA15 /* OpenSans_SemiCondensed-SemiBold.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-SemiBold.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		407AC2058A874B31A9BE81B8 /* OpenSans_SemiCondensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans_SemiCondensed-SemiBoldItalic.ttf"; path = "../assets/fonts/OpenSans_SemiCondensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		71BF43697971459B96083DFE /* PatrickHandSC.ttf */ = {isa = PBXFileReference; name = "PatrickHandSC.ttf"; path = "../assets/fonts/PatrickHandSC.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B3FDB0CDEE064D0692D37D67 /* Radlush.ttf */ = {isa = PBXFileReference; name = "Radlush.ttf"; path = "../assets/fonts/Radlush.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8872AA77C2544B88A6C60397 /* UnicaOne.ttf */ = {isa = PBXFileReference; name = "UnicaOne.ttf"; path = "../assets/fonts/UnicaOne.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9B179712196E494BB70CA890 /* UTM-Dense.ttf */ = {isa = PBXFileReference; name = "UTM-Dense.ttf"; path = "../assets/fonts/UTM-Dense.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		28F1AEE2983048779AEA7A1E /* YanoneKaffeesatz-Bold.ttf */ = {isa = PBXFileReference; name = "YanoneKaffeesatz-Bold.ttf"; path = "../assets/fonts/YanoneKaffeesatz-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		45D109C9F7C44155A468B66C /* YanoneKaffeesatz-ExtraLight.ttf */ = {isa = PBXFileReference; name = "YanoneKaffeesatz-ExtraLight.ttf"; path = "../assets/fonts/YanoneKaffeesatz-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		49BF7904EB1148D383C7DCA2 /* YanoneKaffeesatz-Light.ttf */ = {isa = PBXFileReference; name = "YanoneKaffeesatz-Light.ttf"; path = "../assets/fonts/YanoneKaffeesatz-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A3C54F8F14EF4B60BA2E4E25 /* YanoneKaffeesatz-Medium.ttf */ = {isa = PBXFileReference; name = "YanoneKaffeesatz-Medium.ttf"; path = "../assets/fonts/YanoneKaffeesatz-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B7F14E4841FB46BFBA36D022 /* YanoneKaffeesatz-Regular.ttf */ = {isa = PBXFileReference; name = "YanoneKaffeesatz-Regular.ttf"; path = "../assets/fonts/YanoneKaffeesatz-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C6160AE23DEC4143978535AA /* YanoneKaffeesatz-SemiBold.ttf */ = {isa = PBXFileReference; name = "YanoneKaffeesatz-SemiBold.ttf"; path = "../assets/fonts/YanoneKaffeesatz-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00E356EB1AD99517003FC87E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7699B88040F8A987B510C191 /* libPods-ShoesApp-ShoesAppTests.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C80B921A6F3F58F76C31292 /* libPods-ShoesApp.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00E356EF1AD99517003FC87E /* ShoesAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F21AD99517003FC87E /* ShoesAppTests.m */,
+				00E356F01AD99517003FC87E /* Supporting Files */,
+			);
+			path = ShoesAppTests;
+			sourceTree = "<group>";
+		};
+		00E356F01AD99517003FC87E /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F11AD99517003FC87E /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* ShoesApp */ = {
+			isa = PBXGroup;
+			children = (
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.mm */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB71A68108700A75B9A /* main.m */,
+				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+			);
+			name = ShoesApp;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				5DCACB8F33CDC322A6C60F78 /* libPods-ShoesApp.a */,
+				19F6CBCC0A4E27FBF8BF4A61 /* libPods-ShoesApp-ShoesAppTests.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				13B07FAE1A68108700A75B9A /* ShoesApp */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				00E356EF1AD99517003FC87E /* ShoesAppTests */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				B6D06ABA25894694924C48D5 /* Resources */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* ShoesApp.app */,
+				00E356EE1AD99517003FC87E /* ShoesAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				3B4392A12AC88292D35C810B /* Pods-ShoesApp.debug.xcconfig */,
+				5709B34CF0A7D63546082F79 /* Pods-ShoesApp.release.xcconfig */,
+				5B7EB9410499542E8C5724F5 /* Pods-ShoesApp-ShoesAppTests.debug.xcconfig */,
+				89C6BE57DB24E9ADA2F236DE /* Pods-ShoesApp-ShoesAppTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		B6D06ABA25894694924C48D5 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				4039D99AB3FA418B96722248 /* AirbnbCereal_W_Bd.otf */,
+				3DB0E256B52F44F3BD4EAFBC /* AirbnbCereal_W_Bk.otf */,
+				2D8F2D22CD5D46A5BA087C6A /* AirbnbCereal_W_Blk.otf */,
+				08E21A4A689D4088AFB3B31E /* AirbnbCereal_W_Lt.otf */,
+				7D1720BDFF9E458E85E6B95A /* AirbnbCereal_W_Md.otf */,
+				EEF0E9579683416C8F709BDA /* AirbnbCereal_W_XBd.otf */,
+				2842C9CA207845E49372544A /* AntDesign.ttf */,
+				80E030BC251441D7BC72609D /* Entypo.ttf */,
+				FA6709A7F73F4B67B3D7FD4D /* EvilIcons.ttf */,
+				EE6F99687AD340D6B12B7341 /* Feather.ttf */,
+				BFD10EFA58C94C52ACC159F6 /* FontAwesome.ttf */,
+				64417F99E7E4413D9A1E979C /* FontAwesome5_Brands.ttf */,
+				C9826BA58A504BA9BCB377ED /* FontAwesome5_Regular.ttf */,
+				BAC4235AD6A240429BDA793E /* FontAwesome5_Solid.ttf */,
+				9721229A0DB44A74907DD9DD /* FontAwesome6_Brands.ttf */,
+				4A400D487FDA4A3390D5A397 /* FontAwesome6_Regular.ttf */,
+				835DF3969B9D49D3B079ECF0 /* FontAwesome6_Solid.ttf */,
+				796EAC14456F470C8DD1F377 /* Fontisto.ttf */,
+				1EA6B2A1B4264802ADCAC8D7 /* Foundation.ttf */,
+				D375F73C1B0F4722BC9C17FC /* Ionicons.ttf */,
+				DAA334C9B6364157A2122988 /* MaterialCommunityIcons.ttf */,
+				CCC3CA3BED1640A3B8F3BA39 /* MaterialIcons.ttf */,
+				FB482BCCA05D488E81BA7B82 /* Octicons.ttf */,
+				23E744260DA640DA84EE45CA /* SimpleLineIcons.ttf */,
+				EFEF65699E974E0BAD2EAA9B /* Zocial.ttf */,
+				9DC8A973423440C2B8193CAC /* DAGGERSQUARE.otf */,
+				17A0DE98849544679E9EB17A /* LaOriental.otf */,
+				4E5FD12E50E44578A8C85DD9 /* octin sports rg.otf */,
+				68E5B085DE0D479C8230640D /* Facon.ttf */,
+				B7FE1B5843DF4BC39578579F /* Higher Jump.ttf */,
+				37764C78B5D547B5981A28CF /* MaverickGrotesk.otf */,
+				616823A1F4E541CF8BA9FAF4 /* OpenSans_Condensed-Bold.ttf */,
+				B292E8A3EABC43C28BD46757 /* OpenSans_Condensed-BoldItalic.ttf */,
+				B79316C79C4346BC979D59B6 /* OpenSans_Condensed-ExtraBold.ttf */,
+				22987FE7053843A19894DEAD /* OpenSans_Condensed-ExtraBoldItalic.ttf */,
+				086A7888D7244FE9BD219909 /* OpenSans_Condensed-Italic.ttf */,
+				9AA5A2283D134B79A424C6ED /* OpenSans_Condensed-Light.ttf */,
+				4AD6C2F7F48843F18B333C3B /* OpenSans_Condensed-LightItalic.ttf */,
+				7A439DF6D0A840D3862C7FF4 /* OpenSans_Condensed-Medium.ttf */,
+				CFF875B61D464FDCBB11CD52 /* OpenSans_Condensed-MediumItalic.ttf */,
+				9AA0504EE8F74AA390754F46 /* OpenSans_Condensed-Regular.ttf */,
+				90AC151D0CED4D14BBDF40DB /* OpenSans_Condensed-SemiBold.ttf */,
+				215A3E797E13449CAAE6B38D /* OpenSans_Condensed-SemiBoldItalic.ttf */,
+				424684A030004DC2A27AC656 /* OpenSans_SemiCondensed-Bold.ttf */,
+				F5B351EBF1964023BD1F16EE /* OpenSans_SemiCondensed-BoldItalic.ttf */,
+				1A121D7FDDB144E593ACB16B /* OpenSans_SemiCondensed-ExtraBold.ttf */,
+				3E253A5CF72B41AAA5ACF0E6 /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf */,
+				6C69EED5CC7841BD928027FD /* OpenSans_SemiCondensed-Italic.ttf */,
+				9373A3A3D9274C8695D4AD86 /* OpenSans_SemiCondensed-Light.ttf */,
+				9F615F0C64354154BDE8921F /* OpenSans_SemiCondensed-LightItalic.ttf */,
+				120CC6B917A146259D550CA3 /* OpenSans_SemiCondensed-Medium.ttf */,
+				28ED6674276E4505983DA2B9 /* OpenSans_SemiCondensed-MediumItalic.ttf */,
+				9CAADB26A43743158D99285E /* OpenSans_SemiCondensed-Regular.ttf */,
+				C8F86519257C405CA257EA15 /* OpenSans_SemiCondensed-SemiBold.ttf */,
+				407AC2058A874B31A9BE81B8 /* OpenSans_SemiCondensed-SemiBoldItalic.ttf */,
+				71BF43697971459B96083DFE /* PatrickHandSC.ttf */,
+				B3FDB0CDEE064D0692D37D67 /* Radlush.ttf */,
+				8872AA77C2544B88A6C60397 /* UnicaOne.ttf */,
+				9B179712196E494BB70CA890 /* UTM-Dense.ttf */,
+				28F1AEE2983048779AEA7A1E /* YanoneKaffeesatz-Bold.ttf */,
+				45D109C9F7C44155A468B66C /* YanoneKaffeesatz-ExtraLight.ttf */,
+				49BF7904EB1148D383C7DCA2 /* YanoneKaffeesatz-Light.ttf */,
+				A3C54F8F14EF4B60BA2E4E25 /* YanoneKaffeesatz-Medium.ttf */,
+				B7F14E4841FB46BFBA36D022 /* YanoneKaffeesatz-Regular.ttf */,
+				C6160AE23DEC4143978535AA /* YanoneKaffeesatz-SemiBold.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00E356ED1AD99517003FC87E /* ShoesAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "ShoesAppTests" */;
+			buildPhases = (
+				A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */,
+				00E356EA1AD99517003FC87E /* Sources */,
+				00E356EB1AD99517003FC87E /* Frameworks */,
+				00E356EC1AD99517003FC87E /* Resources */,
+				C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */,
+				F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00E356F51AD99517003FC87E /* PBXTargetDependency */,
+			);
+			name = ShoesAppTests;
+			productName = ShoesAppTests;
+			productReference = 00E356EE1AD99517003FC87E /* ShoesAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		13B07F861A680F5B00A75B9A /* ShoesApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ShoesApp" */;
+			buildPhases = (
+				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
+				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShoesApp;
+			productName = ShoesApp;
+			productReference = 13B07F961A680F5B00A75B9A /* ShoesApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					00E356ED1AD99517003FC87E = {
+						CreatedOnToolsVersion = 6.2;
+						TestTargetID = 13B07F861A680F5B00A75B9A;
+					};
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1120;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "ShoesApp" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* ShoesApp */,
+				00E356ED1AD99517003FC87E /* ShoesAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00E356EC1AD99517003FC87E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				DD22A21A6710429D916BBE73 /* AirbnbCereal_W_Bd.otf in Resources */,
+				B98E6C2C40F440EF95396B74 /* AirbnbCereal_W_Bk.otf in Resources */,
+				FD5D5F4089D145F9A44D71C0 /* AirbnbCereal_W_Blk.otf in Resources */,
+				B7C1F22C496C400B92E65DA0 /* AirbnbCereal_W_Lt.otf in Resources */,
+				2A293D073E5E4654B87D4814 /* AirbnbCereal_W_Md.otf in Resources */,
+				A6F7F6545EC74C00923F87CA /* AirbnbCereal_W_XBd.otf in Resources */,
+				2C78192652984AF7BF7F63AE /* AntDesign.ttf in Resources */,
+				2BEB175F2F274392874635FB /* Entypo.ttf in Resources */,
+				AE47FF6991E7434CB8D07406 /* EvilIcons.ttf in Resources */,
+				4635EE109BF94C0E9205C26B /* Feather.ttf in Resources */,
+				7D438EE2EC5441929D5E45D8 /* FontAwesome.ttf in Resources */,
+				DF4B1BFD9F84412CAF89E977 /* FontAwesome5_Brands.ttf in Resources */,
+				04A0BCB482C143F980E8C08E /* FontAwesome5_Regular.ttf in Resources */,
+				31341B88ECC44F56A2D6CF39 /* FontAwesome5_Solid.ttf in Resources */,
+				D8CE8F191F9D49CDA525AC55 /* FontAwesome6_Brands.ttf in Resources */,
+				1B9159A3713146448C1236C5 /* FontAwesome6_Regular.ttf in Resources */,
+				1EAF97A2F8084864BBDEBE19 /* FontAwesome6_Solid.ttf in Resources */,
+				77785D405481474B8481A97D /* Fontisto.ttf in Resources */,
+				C4FB5241EB2A49F694E99011 /* Foundation.ttf in Resources */,
+				875975EAF43D4C8CB6E87E10 /* Ionicons.ttf in Resources */,
+				6DDDC99B2E8D4BF4BB0FCEC7 /* MaterialCommunityIcons.ttf in Resources */,
+				67230C17B1C74A27A55F3570 /* MaterialIcons.ttf in Resources */,
+				6032279F06AA4274A38230A2 /* Octicons.ttf in Resources */,
+				6D1A0A5A4095441888DA3683 /* SimpleLineIcons.ttf in Resources */,
+				1B1F4FB3FC81488DA0A05908 /* Zocial.ttf in Resources */,
+				F8332CAEFC714D00B79E92BA /* DAGGERSQUARE.otf in Resources */,
+				DB822A8573AD4D978E3AF135 /* LaOriental.otf in Resources */,
+				F8A25274924E4E6AB56840C9 /* octin sports rg.otf in Resources */,
+				646BDB27092F4328ACD4832B /* Facon.ttf in Resources */,
+				E12201E3450B4CB2BB195F85 /* Higher Jump.ttf in Resources */,
+				661E3E2884664D2C8815D9A0 /* MaverickGrotesk.otf in Resources */,
+				619FEB52D84D48A9A6E53F15 /* OpenSans_Condensed-Bold.ttf in Resources */,
+				F377910BB5374871B2A8C465 /* OpenSans_Condensed-BoldItalic.ttf in Resources */,
+				5E4D372D71CB46CFA0242BC8 /* OpenSans_Condensed-ExtraBold.ttf in Resources */,
+				E13B502AAABC46A0BA02BA7C /* OpenSans_Condensed-ExtraBoldItalic.ttf in Resources */,
+				913C6EEFFE4E4F90B6E3F682 /* OpenSans_Condensed-Italic.ttf in Resources */,
+				F2A45EC3974E4BFD9D342839 /* OpenSans_Condensed-Light.ttf in Resources */,
+				7FE10078F67344FA935C5B1C /* OpenSans_Condensed-LightItalic.ttf in Resources */,
+				043BD03BE5BE494BAA9B6E60 /* OpenSans_Condensed-Medium.ttf in Resources */,
+				2769A4825B2D422D982C65CF /* OpenSans_Condensed-MediumItalic.ttf in Resources */,
+				359B34A46AC94AA1A20CA9A7 /* OpenSans_Condensed-Regular.ttf in Resources */,
+				43DA6AD5DE784EEAA9A3AE77 /* OpenSans_Condensed-SemiBold.ttf in Resources */,
+				FD7394BA34844F24BD252F80 /* OpenSans_Condensed-SemiBoldItalic.ttf in Resources */,
+				2A4CD521BBC84918A534FA97 /* OpenSans_SemiCondensed-Bold.ttf in Resources */,
+				D99447CB823642B8BB401FDB /* OpenSans_SemiCondensed-BoldItalic.ttf in Resources */,
+				309F9E5DE5E64B658A087E86 /* OpenSans_SemiCondensed-ExtraBold.ttf in Resources */,
+				BCF5C4270E024294ADF023B5 /* OpenSans_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				888E4CBBF7E2416996BE1BBB /* OpenSans_SemiCondensed-Italic.ttf in Resources */,
+				534A1B064D7B4C27B5A426A8 /* OpenSans_SemiCondensed-Light.ttf in Resources */,
+				3D9A02048E6546C3B99C9994 /* OpenSans_SemiCondensed-LightItalic.ttf in Resources */,
+				9113D4AECE33479FB940C5D7 /* OpenSans_SemiCondensed-Medium.ttf in Resources */,
+				4C5F10918DF842BEB91C2834 /* OpenSans_SemiCondensed-MediumItalic.ttf in Resources */,
+				7887D2B36C124537AFCF5791 /* OpenSans_SemiCondensed-Regular.ttf in Resources */,
+				2A74D6E8C2C648ECB7B70592 /* OpenSans_SemiCondensed-SemiBold.ttf in Resources */,
+				0E47B9A740324564B99D9EAA /* OpenSans_SemiCondensed-SemiBoldItalic.ttf in Resources */,
+				349C0A41CB0541D6994BEEC0 /* PatrickHandSC.ttf in Resources */,
+				A178064B1B8E4DE3918508D7 /* Radlush.ttf in Resources */,
+				3AB9416803E34444AAE74699 /* UnicaOne.ttf in Resources */,
+				DD39DCA83D3246C0B6E9AACE /* UTM-Dense.ttf in Resources */,
+				A26ACC9C633F412987859ED3 /* YanoneKaffeesatz-Bold.ttf in Resources */,
+				9378B4737BE244FC9087D0A7 /* YanoneKaffeesatz-ExtraLight.ttf in Resources */,
+				BC17AF09DB3B4E8FA4284E63 /* YanoneKaffeesatz-Light.ttf in Resources */,
+				345D32CE24F34EF19406C29F /* YanoneKaffeesatz-Medium.ttf in Resources */,
+				077FFCF749A941F9B5C09F16 /* YanoneKaffeesatz-Regular.ttf in Resources */,
+				923B62BA472646288C80C817 /* YanoneKaffeesatz-SemiBold.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShoesApp/Pods-ShoesApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShoesApp/Pods-ShoesApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ShoesApp/Pods-ShoesApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ShoesApp-ShoesAppTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ShoesApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShoesApp-ShoesAppTests/Pods-ShoesApp-ShoesAppTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShoesApp-ShoesAppTests/Pods-ShoesApp-ShoesAppTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ShoesApp-ShoesAppTests/Pods-ShoesApp-ShoesAppTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E235C05ADACE081382539298 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShoesApp/Pods-ShoesApp-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShoesApp/Pods-ShoesApp-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ShoesApp/Pods-ShoesApp-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShoesApp-ShoesAppTests/Pods-ShoesApp-ShoesAppTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShoesApp-ShoesAppTests/Pods-ShoesApp-ShoesAppTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ShoesApp-ShoesAppTests/Pods-ShoesApp-ShoesAppTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00E356EA1AD99517003FC87E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00E356F31AD99517003FC87E /* ShoesAppTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */,
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00E356F51AD99517003FC87E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 13B07F861A680F5B00A75B9A /* ShoesApp */;
+			targetProxy = 00E356F41AD99517003FC87E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00E356F61AD99517003FC87E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5B7EB9410499542E8C5724F5 /* Pods-ShoesApp-ShoesAppTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = ShoesAppTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ShoesApp.app/ShoesApp";
+			};
+			name = Debug;
+		};
+		00E356F71AD99517003FC87E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 89C6BE57DB24E9ADA2F236DE /* Pods-ShoesApp-ShoesAppTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COPY_PHASE_STRIP = NO;
+				INFOPLIST_FILE = ShoesAppTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ShoesApp.app/ShoesApp";
+			};
+			name = Release;
+		};
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-ShoesApp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = ShoesApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = ShoesApp;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-ShoesApp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ShoesApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = ShoesApp;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+				);
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+				);
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "ShoesAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E356F61AD99517003FC87E /* Debug */,
+				00E356F71AD99517003FC87E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ShoesApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "ShoesApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}
